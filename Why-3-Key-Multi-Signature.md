@@ -1,1 +1,1 @@
-There are a limitless number of possible keys that can be used in a [Multi-Signature]https://en.bitcoin.it/wiki/Multisignature system. 
+There are a limitless number of possible keys that can be used in a (Multi-Signature)[https://en.bitcoin.it/wiki/Multisignature] system. 
